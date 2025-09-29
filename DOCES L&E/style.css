@@ -1,0 +1,53 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: white;
+}
+
+@font-face {
+    font-family: great;
+    src: url(fontes/GreatVibes-Regular.ttf)
+    format('truetype');
+}
+
+header {
+    background-color: rgb(6, 52, 93);
+    color: white;
+    padding: 106px;
+    text-align: center;
+    background-image: url(assets/banner.png);
+
+}
+
+nav {
+    background-color: #1B1B1B;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 4px solid #d4af37;
+    border-left: 8px #d4af37;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+nav a {
+    background-color: #1B1B1B;
+    margin: 0 15px;
+    text-decoration: none;
+    color: #d4af37;
+   font-family: 'great', sans-serif;
+   font-size: 30px;
+}
+
+main {
+    padding: 20px;
+}
+
+footer {
+    background-color: rgb(5, 28, 47);
+    color: white;
+    text-align: center;
+    padding: 15px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
